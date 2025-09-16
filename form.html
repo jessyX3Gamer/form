@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="index.css"rel="stylesheet">
+
+    <title>form</title>
+</head>
+<body>
+    <form action="#" method="post" autocomplete="off" class="form">
+        <p class = "title">Register</p><br>
+        <p class = "message">signup now to get full access</p><br>
+          <a href = "loginform.html" onclick="myFunction()">click here to login</a> <br>
+          <br>
+      <div class="container">
+        <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+     <label for="username">User-Name</label>
+    <input type="text" name="username"><br><br>
+     <label for="email">Email:</label>
+    <input type="email" name="email"><br><br>
+      <label for="bdate">Date of birth</label>
+    <input type="date" id="bdate" name="bdate"><br><br>
+    <label for="password">Password:</label>
+    <input type="password" name="password" required maxlength="10"><br><br>
+    <label for="phone">Enter a phone number:</label>
+  <input type="tel" id="phone" name="phone" required
+  placeholder="123-45-678"
+  pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"><br><br>
+   <label for="sex">Sex:</label>
+    <input type="radio" name="sex" id="male" value="male">
+    <label for="male">Male</label>
+    <input type="radio" name="sex" id="female" value="female">
+    <label for="female">Female</label> <br><br>
+    <label for="country">Country</label>
+    <select name="country" id="country">
+        <option>select an option</option>
+          <option value="Nigeria">Nigeria</option>
+        <option value="Ghana">Ghana</option>  <option value="UK">UK</option>
+        <option value="southafrica">Southafrica</option>  <option value="nepal">Nepal</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+        <option value="australia">Australia</option>
+    </select><br><br>
+    <input type="checkbox" name="newsletter" id="newsletter">
+    <label for="newsletter">Subscribe?</label>
+    <br><br>
+   
+    <input type="submit" value="Register" onclick="myFunction2()">
+    <input type="reset" value="Reset-field" ><br><br>
+          
+   </div> 
+   <a href="form2.html">less cryogenic form for eye deficincies</a>     
+ </form>
+ 
+
+<script>
+function myFunction() {
+  alert("Make sure you've registered before you log in");
+}
+</script> 
+
+
+<script>
+function myFunction2() {
+  alert("You have succesfully registered");
+}
+</script> 
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link href="index2.css" rel="stylesheet">
+</head>
+<body>
+    <body>
+    <!---->
+    <fieldset>
+        <legend for="Register">
+          Register
+        </legend>
+        <h1>Fill in the form</h1>
+        <form action="script.php" method="post">
+           <div class="container">
+               <!-- for first name-->
+               <div class="fname">
+                   <label for="first">Name</label>
+                   <input type="text" required="">
+               </div>
+
+                <div class="uname">
+                   <label for="second">Username</label>
+                   <input type="text" required="">
+               </div>
+               <!--for phone-->
+               <div class="phone">
+                <label for="phone">Enter a phone number:</label>
+  <input type="tel" id="phone" name="phone" required
+  placeholder="123-45-678"
+  pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}">
+               </div>
+               <!--for email-->
+               <div class="email">
+                   <label for="email">Email</label>
+                   <input type="email" required="">
+               </div>
+               <!--for gender selection-->
+               <div class="gen">
+                   <label for="gender">Gender</label>
+                   <input type="radio" value="male" name="gender">
+                   <label for="male">male</label>
+                   <input type="radio" value="female" name="gender">
+                   <label for="female">Female</label>
+               </div>
+               <div class="select">
+                    <select name="country" id="country">
+        <option>select an option</option>
+          <option value="Nigeria">Nigeria</option>
+        <option value="Ghana">Ghana</option>  <option value="UK">UK</option>
+        <option value="southafrica">Southafrica</option>  <option value="nepal">Nepal</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+        <option value="australia">Australia</option>
+    </select>
+                   </div>
+                   <div class="pass">
+                       <label for="password">Password</label>
+                       <input type="password" required="" maxlength="9">
+                   </div>
+                   <div class="pass">
+                       <label for="password">confirm-Password</label>
+                       <input type="password" required="" maxlength="9">
+                   </div>
+           </div>
+                   <!--For button-->
+                   <div class="button">
+                       <button type="reset">Reset field</button>
+                     <button>  <a href="loginform.html" onclick="myFunction()">Register</a></button>
+                    </div>
+        </form>
+    </fieldset>
+   
+  
+
+<script>
+function myFunction() {
+  alert("Registration Successful. you will now be taken into a login page to authorize your account");
+}
+</script> 
+
+</body>
+</body>
+</html>

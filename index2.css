@@ -1,0 +1,92 @@
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+ }
+ 
+ body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+     background-image: url(james-yarema-E-CdfbrnnFs-unsplash.jpg);
+    background-repeat: no-repeat ;
+    background-attachment: fixed;
+    background-size: cover;
+
+ }
+  fieldset{
+            width: 50%;
+            height: auto;
+            margin: 40px auto;
+            border-color: cyan;
+            box-shadow: rgba(0,0,0,0.12);
+            background-color: cornsilk;
+        }
+        legend{
+            font-size: 1.3em;
+            text-transform: uppercase;
+            font-weight: bold;
+            color: hsl(180, 87%, 6%);
+        }
+            
+        h1{
+            text-align: center;
+            color:rgb(1, 18, 18);
+            font-variant: small-caps;
+            padding: 20px 0px;
+        
+            }
+            .container{
+                padding: 0px 40px;
+            }
+            .container div:not(.gen){
+                display: flex;
+                flex-direction: column;
+                padding: 10px 0px;
+            }
+            .container div input, select{
+                outline: none;
+                border: none;
+                height: 20px;
+                border-bottom: 2px solid darkcyan;
+                background-color: transparent;
+            }
+            .container div label{
+                color:rgb(1, 29, 29);
+                font-size: 1.1em;
+                margin-bottom: 0px;
+                        }
+            .gen label, input{
+                padding: 0px 10px 0px 0px;
+            }
+            .container input:focus{
+                border-bottom: 2px solid black;
+            }
+            .button{
+                display: flex;
+                flex-direction: row;
+                justify-content:space-between;
+                align-items: center;
+                padding: 20px 40px;
+            }
+            .button button{
+                padding: 10px 20px;
+                background-color: rgb(4, 51, 51);
+                outline: none;
+                border: none;
+                font-size: 1em;
+                color: #fff;
+            }
+            .button button:hover{
+                color: crimson;
+                cursor: pointer;
+            }
+            a{
+             color: white;
+            }
+            a:hover{
+                color: crimson;
+            }
+            

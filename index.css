@@ -1,0 +1,48 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+ }
+ body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+     background-image: url(watercolor-splash-white-background.jpg);
+    background-repeat: no-repeat ;
+    background-attachment: fixed;
+    background-size: cover;
+
+ }
+
+ .form{
+    
+    align-items: flex-start;
+    background: cyan;
+    padding: 10px;
+    position: absolute;
+      border: 1px solid black;
+      border-radius: 10px;
+ }
+.title{
+    font-size: 50px;
+    color:black;
+    font-weight: 50px;
+    letter-spacing: 2px;
+    position: relative;
+    text-align: center;
+}
+
+
+
+  @media only screen and (max-width: 768px){
+     .form{
+         display: flex;
+         flex-direction: row;
+         justify-content: space-around;
+         align-items: center;
+      margin-top: 30px;
+      flex-wrap: wrap;
+     }
+    }
